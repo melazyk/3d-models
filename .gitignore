@@ -18,3 +18,8 @@ venv/
 # Editor
 .DS_Store
 *.swp
+
+# Third-party artwork (club logos etc.) dropped into a model dir for personal builds.
+models/*/logo.svg
+# Downloaded third-party models used by remix scripts.
+models/*/vendor/*.3mf
